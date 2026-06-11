@@ -13,3 +13,6 @@ dist-ssr
 .parcel-cache
 .eslintcache
 .vercel
+
+# Claude Code local config
+.claude
